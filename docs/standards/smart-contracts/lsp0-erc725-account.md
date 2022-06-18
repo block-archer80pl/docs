@@ -1,6 +1,6 @@
 ---
 title: LSP0ERC725Account
-sidebar_position: 3
+sidebar_position: 4
 ---
 
 # LSP0ERC725Account
